@@ -1,0 +1,25 @@
+# Business Problem
+
+##Stakeholder
+Owner/Manager of a BJJ acadmey serving adults in Seminole County, FL
+
+## Decision to support
+Where should the gym focus adult evening=class marketing and what enrollment experiments should it test?
+
+## Primary Outcome
+Number of adult remembers retained and new member sign-up trends during period of 90 days after proposed recommendation is rolled out and implemented. 
+
+## Secondary outcomes
+- lead-to-trial booking rate
+- Trial attendance rate
+- Trial-to-paid-conversion rate
+- Evening-class fill rate
+- 30 -day and 90-day retention
+
+## Unit of analysis
+Census tract, Zip code tabulation area, current BJJ member data (scrubbed of PII) 
+
+## Constraints
+- Use only public, aggregate geographic data 
+- Gym memmber PII - specifically addresses - are not exposed
+- Health-related measures are market context, not evidence about individual 
